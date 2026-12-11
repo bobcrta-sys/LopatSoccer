@@ -9,7 +9,7 @@ general style linter. The application itself has no npm runtime dependency.
 For example, in PowerShell:
 
 ```powershell
-$env:TRACKER_SOURCE = '/absolute/path/to/base/lopatcong-game-tracker (6).html'
+$env:TRACKER_SOURCE = '/absolute/path/to/base/lopatcongtracker.html'
 npm test
 Remove-Item Env:TRACKER_SOURCE
 npm test

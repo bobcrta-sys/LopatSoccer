@@ -3,7 +3,7 @@ const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 
 const root = path.join(__dirname, '..');
-const source = process.env.TRACKER_SOURCE || path.join(root, 'lopatcong-game-tracker (6).html');
+const source = process.env.TRACKER_SOURCE || path.join(root, 'lopatcongtracker.html');
 const html = fs.readFileSync(source, 'utf8');
 let count = 0;
 for (const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
