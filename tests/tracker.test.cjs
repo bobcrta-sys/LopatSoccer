@@ -4,7 +4,7 @@ const assert = require('node:assert/strict');
 const { test, before, after } = require('node:test');
 const { chromium } = require('playwright');
 
-const source = process.env.TRACKER_SOURCE || path.join(__dirname, '..', 'lopatcong-game-tracker (6).html');
+const source = process.env.TRACKER_SOURCE || path.join(__dirname, '..', 'lopatcongtracker.html');
 const html = fs.readFileSync(source, 'utf8');
 const origin = 'http://tracker.test';
 let browser;
