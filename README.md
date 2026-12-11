@@ -2,7 +2,7 @@
 
 A browser-based soccer game tracker for attendance, substitutions, playing time, goals, match reports, and season summaries.
 
-Open **index.html** to use the maintained tracker. It redirects to `lopatcong-game-tracker (6).html`, which remains a self-contained file. The other numbered and unnumbered tracker files are legacy snapshots. They share browser storage keys with the maintained version; avoid switching between them when recording a match.
+Open **index.html** to use the maintained tracker. It redirects to `lopatcong-game-tracker (6).html`, which remains a self-contained file. Older tracker snapshots were removed because they shared browser storage with this version; they remain available in the Git history.
 
 You can also serve this folder using a static web server. No application build step is required. Browser storage is specific to the browser and site origin, so use the same URL to return to your saved games. Opening a downloaded file and opening a hosted copy may use different storage.
 
